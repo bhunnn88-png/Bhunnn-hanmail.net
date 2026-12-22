@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>삼천리종합상사 | 아산 배방 대형 철물·공구</title>
+<meta name="description" content="충남 아산시 배방읍 대형 철물·공구·산업안전용품 매장 삼천리종합상사. 계양전동공구 대리점, 고려용접봉 도·소매. 매일 06:30~18:00 연중무휴 영업, 아산·천안 4방향 매일 순환배송." />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="삼천리종합상사 | 아산 배방 대형 철물·공구" />
+<meta property="og:description" content="계양전동공구 대리점 · 고려용접봉 도·소매 · 365일 연중무휴 매일 06:30~18:00 · 충남 아산시 배방읍 갈산교로 72-42" />
+<meta property="og:image" content="assets/hero-drone.jpg" />
+<style>
+/*
+  Design concept:
+  Three off-screen possibilities:
+  1. Red-roof hardware store signboard & dark steel workshop bench
+  2. Yellow safety helmet & folded architectural blueprint
+  3. Corrugated delivery crate with stamped shipping labels
+  Chosen: Red-roof hardware store signboard & dark steel workshop (#101A2A ground, #C92A2A 삼천리 red, #F5A623 safety amber, #F5F3EE clean concrete light bands) matching the actual building aerial photo.
+  Display font: Do Hyeon / Body font: Pretendard / Numbers: Barlow Condensed.
+*/
+
+:root {
+  --navy: #101A2A;
+  --navy-2: #18263C;
+  --red: #C92A2A;
+  --red-dark: #A61E1E;
+  --amber: #F5A623;
+  --paper: #F5F3EE;
+  --card: #FFFFFF;
+  --ink: #141B24;
+  --muted: #556070;
+  --line: #E0DDD5;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: calc(82px + env(safe-area-inset-bottom));
+}
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* Top bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(16, 26, 42, 0.96);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border-bottom: 2px solid var(--red);
+}
+.topbar-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.brand-badge {
+  background: var(--red);
+  color: #fff;
+  font-family: "Do Hyeon", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  padding: 5px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.brand-sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.82);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.top-call {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: #141B24;
+  font-weight: 800;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+/* Container */
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  background: var(--navy);
+  color: #fff;
+  overflow: hidden;
+}
+.hero-photo {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16,26,42,0.18) 0%, rgba(16,26,42,0.52) 55%, rgba(16,26,42,0.98) 100%);
+}
+.hero-content {
+  position: relative;
+  margin-top: -138px;
+  padding: 0 0 36px;
+  z-index: 2;
+}
+.open-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201, 42, 42, 0.94);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.open-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FFE066;
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-family: "Do Hyeon", sans-serif;
+  font-weight: 400;
+  font-size: clamp(36px, 8vw, 60px);
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+}
+.hero h1 span {
+  color: var(--amber);
+}
+.hero-desc {
+  margin: 0 0 22px;
+  font-size: 16px;
+  color: rgba(255,255,255,0.88);
+  max-width: 560px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn {
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  border: 0;
+  transition: transform 0.12s ease;
+}
+.btn:active { transform: scale(0.97); }
+.btn-primary {
+  background: var(--red);
+  color: #fff;
+}
+.btn-amber {
+  background: var(--amber);
+  color: #101A2A;
+}
+.btn-ghost {
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.34);
+}
+
+/* Stats bar */
+.stats-band {
+  background: var(--navy-2);
+  color: #fff;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: rgba(255,255,255,0.12);
+}
+.stat {
+  background: var(--navy-2);
+  padding: 18px 14px;
+  text-align: center;
+}
+.stat-num {
+  font-family: "Barlow Condensed", "Do Hyeon", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--amber);
+  line-height: 1.05;
+}
+.stat-label {
+  margin-top: 4px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.84);
+}
+
+/* Sections */
+section {
+  padding: 40px 0;
+}
+.sec-head {
+  margin-bottom: 20px;
+}
+.sec-title {
+  margin: 0;
+  font-family: "Do Hyeon", sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 5vw, 38px);
+  color: var(--navy);
+  line-height: 1.15;
+}
+.sec-sub {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* Category filter */
+.filter-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 18px;
+  -webkit-overflow-scrolling: touch;
+}
+.filter-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1.5px solid #C8C4BA;
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.filter-btn.active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+/* Item grid */
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.item-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.item-card.hidden { display: none; }
+.item-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #ECEAE4;
+}
+.item-body {
+  padding: 12px 13px 14px;
+}
+.item-name {
+  margin: 0 0 4px;
+  font-family: "Do Hyeon", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: var(--navy);
+}
+.item-desc {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* Brands strip */
+.brands-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.brand-card {
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.brand-card img {
+  width: 132px;
+  height: 58px;
+  object-fit: contain;
+  flex-shrink: 0;
+  background: #fff;
+  border-radius: 6px;
+}
+.brand-card .b-txt strong {
+  display: block;
+  font-size: 16px;
+  color: var(--navy);
+}
+.brand-card .b-txt span {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Strengths */
+.strength-band {
+  background: var(--navy);
+  color: #fff;
+}
+.strength-band .sec-title { color: #fff; }
+.strength-band .sec-sub { color: rgba(255,255,255,0.78); }
+.strength-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.strength-item {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+.strength-num {
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--amber);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.strength-item h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+}
+.strength-item p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255,255,255,0.84);
+}
+
+/* CEO & Storefront */
+.ceo-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.ceo-photo-wrap {
+  background: #1B2430;
+  overflow: hidden;
+}
+.ceo-photo-wrap img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center 18%;
+}
+.ceo-body {
+  padding: 22px 20px;
+}
+.ceo-quote {
+  margin: 0 0 12px;
+  font-family: "Do Hyeon", sans-serif;
+  font-weight: 400;
+  font-size: clamp(24px, 4.5vw, 30px);
+  color: var(--navy);
+  line-height: 1.25;
+}
+.ceo-body p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  color: #364152;
+}
+.ceo-sign {
+  font-weight: 800;
+  color: var(--red);
+  font-size: 15px;
+}
+.store-front-card {
+  margin-top: 16px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.store-front-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+.store-front-cap {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.yt-link {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  background: #CC0000;
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Location & Contact */
+.loc-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.map-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.map-box iframe {
+  display: block;
+  width: 100%;
+  height: 260px;
+  border: 0;
+}
+.map-foot {
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: #FAF9F6;
+  border-top: 1px solid var(--line);
+}
+.info-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+.info-row {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.info-row:last-child { border-bottom: 0; }
+.info-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.info-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.info-val a.phone-link {
+  color: var(--red);
+  font-family: "Barlow Condensed", "Pretendard", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+}
+.copy-btn {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1.5px solid #C8C4BA;
+  background: #fff;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.qr-box {
+  margin-top: 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.qr-box img {
+  width: 96px;
+  height: 96px;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  padding: 4px;
+}
+.qr-box strong {
+  display: block;
+  font-size: 16px;
+  color: var(--navy);
+}
+.qr-box span {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+/* Footer */
+footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.78);
+  padding: 26px 0;
+  font-size: 13px;
+  text-align: center;
+}
+footer strong {
+  display: block;
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+/* Fixed mobile bar */
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  background: rgba(16, 26, 42, 0.98);
+  border-top: 1px solid rgba(255,255,255,0.14);
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 10px;
+}
+.bottom-bar a {
+  flex: 1;
+  min-height: 48px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.bb-call { background: var(--red); color: #fff; }
+.bb-map { background: var(--amber); color: #101A2A; }
+
+/* Toast */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 92px;
+  transform: translateX(-50%) translateY(16px);
+  background: #101A2A;
+  color: #fff;
+  padding: 11px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 80;
+  white-space: nowrap;
+}
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Wide desktop layout */
+@media (min-width: 760px) {
+  body { padding-bottom: 0; }
+  .bottom-bar { display: none; }
+  .hero-photo { height: 480px; }
+  .hero-content { margin-top: -175px; padding-bottom: 48px; }
+  .stats-grid { grid-template-columns: repeat(4, 1fr); }
+  .items-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .brands-grid { grid-template-columns: repeat(2, 1fr); }
+  .strength-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .ceo-card { grid-template-columns: 320px 1fr; }
+  .ceo-photo-wrap img { height: 100%; min-height: 320px; }
+  .loc-grid { grid-template-columns: 1.15fr 1fr; align-items: start; }
+  .map-box iframe { height: 340px; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-mark">
+      <span class="brand-badge">삼천리종합상사</span>
+      <span class="brand-sub">아산 배방 · 매일 06:30~18:00</span>
+    </div>
+    <a class="top-call" href="tel:01023646499">대표 직통 연결</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0;">
+  <div class="hero-photo">
+    <img src="assets/hero-drone.jpg" alt="충남 아산 배방 삼천리종합상사 대형 매장 드론 전경" />
+  </div>
+  <div class="wrap hero-content">
+    <div class="open-pill"><span class="open-dot"></span>365일 연중무휴 · 매일 06:30 ~ 18:00</div>
+    <h1>없는 게 없는<br><span>대형 철물점</span></h1>
+    <p class="hero-desc">공구·철물·용접자재·안전용품·건축자재·생활용품까지. 아산·천안 현장에 필요한 모든 것을 한곳에서 준비합니다.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:01023646499">010-2364-6499 전화</a>
+      <a class="btn btn-amber" href="https://maps.google.com/?cid=6521558498649019076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">길찾기 열기</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@TV-hl9oy">다한다삼천리TV</a>
+    </div>
+  </div>
+</section>
+
+<div class="stats-band">
+  <div class="wrap" style="padding:0;">
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">2,042㎡</div>
+        <div class="stat-label">자가 대형 시설</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">365일</div>
+        <div class="stat-label">일요일·공휴일 영업</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">06:30</div>
+        <div class="stat-label">매일 이른 아침 오픈</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">4방향</div>
+        <div class="stat-label">아산·천안 순환배송</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="items">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">취급 품목</h2>
+      <p class="sec-sub">원하시는 분야를 눌러 바로 확인하세요.</p>
+    </div>
+
+    <div class="filter-row" role="tablist" aria-label="취급 품목 분류">
+      <button class="filter-btn active" type="button" data-filter="all">전체 보기</button>
+      <button class="filter-btn" type="button" data-filter="tool">공구·철물</button>
+      <button class="filter-btn" type="button" data-filter="weld">용접·안전</button>
+      <button class="filter-btn" type="button" data-filter="build">건축·생활</button>
+    </div>
+
+    <div class="items-grid">
+      <article class="item-card" data-cat="tool">
+        <img class="item-thumb" src="assets/item1.jpg" alt="전동공구" />
+        <div class="item-body">
+          <h3 class="item-name">전동공구</h3>
+          <p class="item-desc">계양전동공구 대리점 · 드릴·그라인더·절단기 정품 취급</p>
+        </div>
+      </article>
+      <article class="item-card" data-cat="tool">
+        <img class="item-thumb" src="assets/item2.jpg" alt="수공구 및 철물" />
+        <div class="item-body">
+          <h3 class="item-name">수공구 · 철물</h3>
+          <p class="item-desc">렌치·스패너·볼트·너트·포장재 등 현장 소모품 완비</p>
+        </div>
+      </article>
+      <article class="item-card" data-cat="weld">
+        <img class="item-thumb" src="assets/item3.jpg" alt="용접자재" />
+        <div class="item-body">
+          <h3 class="item-name">용접자재</h3>
+          <p class="item-desc">고려용접봉 도·소매 · 용접기·연마석·절단/절삭용품</p>
+        </div>
+      </article>
+      <article class="item-card" data-cat="weld">
+        <img class="item-thumb" src="assets/item4.jpg" alt="안전용품" />
+        <div class="item-body">
+          <h3 class="item-name">안전용품</h3>
+          <p class="item-desc">안전모·안전화·장갑·보안경·방한용품 일체 구비</p>
+        </div>
+      </article>
+      <article class="item-card" data-cat="build">
+        <img class="item-thumb" src="assets/item5.jpg" alt="건축자재" />
+        <div class="item-body">
+          <h3 class="item-name">건축자재</h3>
+          <p class="item-desc">합판·목재·파이프·각재 등 주문형 납품 및 직배송</p>
+        </div>
+      </article>
+      <article class="item-card" data-cat="build">
+        <img class="item-thumb" src="assets/item6.jpg" alt="생활용품" />
+        <div class="item-body">
+          <h3 class="item-name">생활용품</h3>
+          <p class="item-desc">현장 휴게실·사업장·가정에서 바로 쓰는 필수 소모품</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="brands-grid">
+      <div class="brand-card">
+        <img src="assets/kyeang-logo.png" alt="계양전동공구 대리점" />
+        <div class="b-txt">
+          <strong>계양전동공구 공식 대리점</strong>
+          <span>현장 전문가용 전동공구 정품·부속·상담</span>
+        </div>
+      </div>
+      <div class="brand-card">
+        <img src="assets/goryeo-sign.jpg" alt="고려용접봉 도소매" />
+        <div class="b-txt">
+          <strong>고려용접봉 도·소매 전문</strong>
+          <span>용접 소모자재·용접기 수리 및 대량 납품</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strength-band">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">삼천리종합상사가 선택받는 이유</h2>
+      <p class="sec-sub">아산·천안 현장 사람들이 급하면 가장 먼저 찾는 곳입니다.</p>
+    </div>
+    <div class="strength-grid">
+      <div class="strength-item">
+        <div class="strength-num">01</div>
+        <h3>현장 직배송 · 순환 배달</h3>
+        <p>당일 배송과 중앙 집중식 4방향 매일 순환배송으로 현장이 멈추지 않게 챙깁니다.</p>
+      </div>
+      <div class="strength-item">
+        <div class="strength-num">02</div>
+        <h3>정품 · 정량 · 정직한 가격</h3>
+        <p>믿고 찾는 정품 자재만 취급하며, 사업장 거래처 주문형 납품과 출장수리·임대까지 지원합니다.</p>
+      </div>
+      <div class="strength-item">
+        <div class="strength-num">03</div>
+        <h3>현장 전문가 상담</h3>
+        <p>용접·공구·자재 규격이 헷갈릴 때 전화 한 통이면 현장에 딱 맞는 제품으로 정확히 안내합니다.</p>
+      </div>
+      <div class="strength-item">
+        <div class="strength-num">04</div>
+        <h3>넓은 자가 주차장</h3>
+        <p>1톤 화물차와 대형 차량도 매장 앞에 편하게 대고 바로 실어 가실 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">대표 인사말</h2>
+    </div>
+    <div class="ceo-card">
+      <div class="ceo-photo-wrap">
+        <img src="assets/ceo.jpg" alt="삼천리종합상사 이병헌 대표" />
+      </div>
+      <div class="ceo-body">
+        <h3 class="ceo-quote">“필요한 건 전화 한 통이면 준비합니다.”</h3>
+        <p>2012년 작은 책상 하나로 시작해 고객님들께서 보내 주신 믿음으로 오늘의 삼천리종합상사가 되었습니다.</p>
+        <p>작은 볼트 하나를 찾으셔도, 급한 현장 자재가 필요하셔도 언제든 편하게 들르실 수 있도록 365일 새벽 6시 30분부터 문을 열어 두고 있겠습니다.</p>
+        <div class="ceo-sign">삼천리종합상사 대표 이병헌</div>
+      </div>
+    </div>
+
+    <div class="store-front-card">
+      <img src="assets/store-front.jpg" alt="삼천리종합상사 매장 정면" />
+      <div class="store-front-cap">
+        <span>공구 시연과 현장 꿀팁은 유튜브에서 바로 보실 수 있습니다.</span>
+        <a class="yt-link" href="https://www.youtube.com/@TV-hl9oy">다한다삼천리TV 보러가기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location" style="background:#ECEAE3;">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">오시는 길 · 연락처</h2>
+      <p class="sec-sub">배방장례식장 옆, 넓은 주차장이 준비되어 있습니다.</p>
+    </div>
+
+    <div class="loc-grid">
+      <div class="map-box">
+        <iframe src="https://maps.google.com/maps?q=36.7799147,127.0650162&z=16&output=embed&hl=ko" title="삼천리종합상사 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-foot">
+          <span style="font-size:14px;font-weight:700;color:var(--navy);">충남 아산시 배방읍 갈산교로 72-42</span>
+          <a class="btn btn-amber" style="min-height:40px;padding:0 14px;font-size:14px;" href="https://maps.google.com/?cid=6521558498649019076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">지도 앱으로 열기</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="info-card">
+          <div class="info-row">
+            <span class="info-label">도로명 주소</span>
+            <div class="info-val">
+              <span style="user-select:text;-webkit-user-select:text;">충남 아산시 배방읍 갈산교로 72-42</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-label">지번 주소</span>
+            <div class="info-val">
+              <span style="user-select:text;-webkit-user-select:text;">충남 아산시 배방읍 공수리 6-11</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-label">영업시간</span>
+            <div class="info-val">
+              <span>매일 06:30 ~ 18:00 (365일 연중무휴)</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-label">대표 직통</span>
+            <div class="info-val">
+              <a class="phone-link" href="tel:01023646499">010-2364-6499</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-label">매장 전화 / FAX</span>
+            <div class="info-val">
+              <a class="phone-link" href="tel:0415494240">041-549-4240</a>
+              <span style="font-size:13px;color:var(--muted);">FAX 041-549-4243</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-label">이메일</span>
+            <div class="info-val">
+              <span style="font-size:15px;user-select:text;-webkit-user-select:text;">bhunnn@hanmail.net</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="qr-box">
+          <img src="assets/qr.png" alt="삼천리종합상사 네이버 스마트스토어 QR코드" />
+          <div>
+            <strong>네이버 스마트스토어</strong>
+            <span>QR코드를 스캔하면 온라인에서도 삼천리종합상사 제품을 바로 확인하실 수 있습니다.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>삼천리종합상사 (구. 삼천리철물마트) · 대표 이병헌</strong>
+    충남 아산시 배방읍 갈산교로 72-42 (공수리 6-11) · 010-2364-6499 · 041-549-4240<br>
+    언제나 고객의 현장을 응원합니다.
+  </div>
+</footer>
+
+<nav class="bottom-bar" aria-label="빠른 연락">
+  <a class="bb-call" href="tel:01023646499">010-2364-6499 전화</a>
+  <a class="bb-map" href="https://maps.google.com/?cid=6521558498649019076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">길찾기 열기</a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.item-card');
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-filter');
+      btns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      cards.forEach(function (c) {
+        if (f === 'all' || c.getAttribute('data-cat') === f) {
+          c.classList.remove('hidden');
+        } else {
+          c.classList.add('hidden');
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
